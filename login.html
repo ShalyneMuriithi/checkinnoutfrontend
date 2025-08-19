@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="./js/login.js"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gray-100">
+    <div class="bg-white p-8 rounded-lg shadow-lg w-96">
+        <h2 class="text-2xl font-bold mb-4 text-center">Login</h2>
+        <form id="loginForm" class="space-y-4">
+            <input type="text" id="username" placeholder="Username" class="w-full p-2 border rounded" required>
+            <input type="password" id="password" placeholder="Password" class="w-full p-2 border rounded" required>
+            <button type="submit" class="w-full p-2 bg-indigo-600 text-white rounded hover:bg-indigo-700">Login</button>
+        </form>
+        <p id="loginMessage" class="text-center text-green-500 mt-4 hidden">Login successful! Redirecting...</p>
+    </div>
+</body>
+</html>
